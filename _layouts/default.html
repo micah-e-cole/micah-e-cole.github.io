@@ -31,21 +31,23 @@
   <script src="{{ '/js/common.js' | relative_url }}"></script>
 
   {% include swiper.html %}
-  <!-- Swiper JS -->
+  <!-- Swiper JS: runs only on pages that include a carousel -->
   <script>
-    var swiper = new Swiper(".mySwiper", {
-      slidesPerView: 1,
-      centeredSlides: true,
-      loop: true,
-      navigation: {
-        nextEl: ".swiper-button-next",
-        prevEl: ".swiper-button-prev"
-      },
-      pagination: {
-        el: ".swiper-pagination",
-        clickable: true
-      }
-    });
+    if (document.querySelector('.mySwiper')) {
+      var swiper = new Swiper(".mySwiper", {
+        slidesPerView: 1,
+        centeredSlides: true,
+        loop: true,
+        navigation: {
+          nextEl: ".swiper-button-next",
+          prevEl: ".swiper-button-prev"
+        },
+        pagination: {
+          el: ".swiper-pagination",
+          clickable: true
+        }
+      });
+    }
   </script>
 </body>
 
