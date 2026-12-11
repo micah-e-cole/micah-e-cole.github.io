@@ -3,7 +3,7 @@
   height: auto; // Allow the wrapper to adjust based on content
 }
 
-@media (min-heaight: 800px) { // Ensure the wrapper is at least 800px tall
+@media (min-height: 800px) { // Ensure the wrapper is at least 800px tall
 .swiper-container-wrapper {
   min-height: 80vh;
   display: flex;
