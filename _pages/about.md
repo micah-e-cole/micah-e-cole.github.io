@@ -4,12 +4,12 @@ title: About <em>Me</em>
 permalink: /about/
 # image: '/images/profile_image_sidebar.jpg'
 ---
-I build tools and systems that make data reliable, accessible, and useful.
+The first thing I ask about any process is: where do people go when they have questions about this? Usually, the answer is one person's name. My second question is, "And if they're out?" The response is mostly crickets. The report logic lives in one person's head. The steps needed for an export take an afternoon of hand-checking. The migration is "just" a few thousand manual entries. That's the kind of problem I like to work on, and I try to replace it with something other people can run and trust without calling me.
 
-My background spans data analysis, systems administration, process automation, and compliance-regulated environments. I have spent the better part of a decade solving operational problems by building things — from Python ETL tools and Excel automation systems to Power BI dashboards and local LLM applications. The through-line in all of it is the same: find where the friction is, understand what the people closest to the problem actually need, and build something they can own and use without coming back to me every time.
+I didn't get here in a straight line. My first job in higher education was at the front desk of a financial aid office as a student, answering phones and helping people through forms. Later, in admissions and financial aid at UVA, I built the reports department chairs used to make graduate offers.
 
-I work daily with SQL, Python, and Power BI, and I integrate AI tools including Claude, GitHub Copilot, and Microsoft Copilot into my workflows as standard practice. I have operated within FERPA and HIPAA compliance frameworks, which means data accuracy and responsible access are foundational to how I approach every project.
+After an injury, I spent several years in hands-on technical work: repairing phones and computers, soldering boards, and wiring electrical connections. Board-level repair teaches patience, and to check your work before calling it done. Skip that step and you can damage the part, or yourself.
 
-Outside of professional work I contribute to open source projects, participate in knowledge-sharing forums, and volunteer time to help others navigate the technology landscape. Giving back to the community that helped shape my skills is something I take seriously.
+After that came customer support and web content for a home inspection business, my own consulting practice, and supporting Epic and MyChart users in healthcare. Now I'm back in higher ed in systems analysis and administration, helping move a university onto a new ERP.
 
-I am currently open to data analyst, systems analyst, and data operations roles at companies where building reliable, impactful data systems is the core of the work.
+I'm working on a Master of Data Science and a Workday Pro certification. This site started as a Jekyll theme I chose for its simplicity and extensibility. I've since built on it with my own HTML, SCSS, JavaScript, and Liquid, including a photo carousel the theme didn't have. When I step away from a screen, I build furniture using traditional hand-tool techniques.
